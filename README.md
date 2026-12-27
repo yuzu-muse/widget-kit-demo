@@ -8,7 +8,7 @@ All data on the demo page is static placeholder mock data. Nothing is live, pers
 
 React, Vite, Bun and shadcn/ui. Deployed to GitHub Pages by GitHub Actions.
 
-- Demo: https://yuzu-muse.github.io/spaces/widget-kit-demo/
+- Demo: https://yuzu-muse.github.io/spaces/widget-kit/
 - Homepage: https://yuzu-muse.github.io/
 - GitHub: https://github.com/yuzu-muse
 - Muse: https://muse.ai

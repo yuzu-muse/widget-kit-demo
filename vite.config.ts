@@ -5,7 +5,7 @@ import { defineConfig } from "vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: "/spaces/widget-kit-demo/",
+  base: "/spaces/widget-kit/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
